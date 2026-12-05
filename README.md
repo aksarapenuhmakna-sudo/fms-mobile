@@ -4,7 +4,7 @@ Aplikasi Android untuk [FMS Online](http://fms.onlineapp.id/): pelacakan aset di
 
 ## Unduh
 
-[FMS-Mobile-v1.1.apk](https://github.com/aksarapenuhmakna-sudo/fms-mobile/releases/latest/download/FMS-Mobile-v1.1.apk) — Android 8.0+
+[FMS-Mobile-v1.2.apk](https://github.com/aksarapenuhmakna-sudo/fms-mobile/releases/latest/download/FMS-Mobile-v1.2.apk) — Android 8.0+
 
 ## Fitur
 
@@ -14,6 +14,12 @@ Aplikasi Android untuk [FMS Online](http://fms.onlineapp.id/): pelacakan aset di
 - **Bantuan** — tombol chat CS WhatsApp.
 
 ## Riwayat versi
+
+### v1.2
+
+- Motion report: rute hanya digambar sepanjang pergerakan aset — peta bersih dulu, lalu garis tersambung mengikuti urutan waktu (sebelumnya seluruh rute langsung muncul).
+- Titik pergerakan diurutkan berdasarkan waktu.
+- Tetap mendukung OpenStreetMap dan Google Maps (Peta/Satelit).
 
 ### v1.1
 
